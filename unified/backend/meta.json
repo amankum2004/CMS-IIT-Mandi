@@ -1,0 +1,44 @@
+{
+  "IC":  60,
+  "total_required_credits": 160,
+  "branches": {
+    "BIO": {
+      "DC": 42,
+      "DE": 24
+    },
+    "CE": {
+      "DC": 49,
+      "DE": 17
+    },
+    "CSE": {
+      "DC": 38,
+      "DE": 28
+    },
+    "DSE": {
+      "DC": 39,
+      "DE": 27
+    },
+    "EE": {
+      "DC": 54,
+      "DE": 12
+    },
+    "EP": {
+      "DC": 37,
+      "DE": 29
+    },
+    "ME": {
+      "DC": 51,
+      "DE": 15
+    },
+    "MSE": {
+      "DC": 45,
+      "DE": 21
+    },
+    "MNC": {
+      "DC": 51,
+      "DE": 15
+    }
+  },
+  "max_credits_sem_default":22,
+  "HSS_rec_btech":12
+}

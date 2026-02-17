@@ -1,0 +1,8 @@
+version: "3.9"
+services:
+  server:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      POSTGRES_DATABASE_URL: "<URI_WHERE_DB_LIES>"
